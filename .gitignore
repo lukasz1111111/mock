@@ -7,12 +7,13 @@ env/
 venv/
 ENV/
 .venv
-*.mp4
-*.webm
-*.ogg
-*.ogv
-*.avi
-*.mov
+# Ignore video files in root directory, but allow in video/ folder
+/*.mp4
+/*.webm
+/*.ogg
+/*.ogv
+/*.avi
+/*.mov
 
 .DS_Store
 *.log
