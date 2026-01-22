@@ -13,9 +13,6 @@ ENV/
 *.ogv
 *.avi
 *.mov
-video/*.mp4
-video/*.webm
-video/*.ogg
-video/*.ogv
+
 .DS_Store
 *.log
